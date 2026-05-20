@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palazio Del Chefe | Restaurante – Tatuapé, São Paulo</title>
+  <meta name="description" content="Palazio Del Chefe – restaurante em Tatuapé, São Paulo. Pratos tradicionais, atendimento caloroso. R. Apucarana, 480. (11) 2359-7134." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-main">Palazio</span>
+        <span class="logo-sub">Del Chefe</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre">Sobre</a>
+        <a href="#menu">Cardápio</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contato">Contato</a>
+        <a href="https://wa.me/551123597134" target="_blank" class="btn-reserva">Reservar</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-pretitle">Bem-vindo ao</p>
+      <h1 class="hero-title">Palazio<br /><em>Del Chefe</em></h1>
+      <p class="hero-subtitle">Sabores autênticos em Tatuapé, São Paulo</p>
+      <div class="hero-badges">
+        <span class="badge">⭐ 4.7 no Google</span>
+        <span class="badge">105 avaliações</span>
+        <span class="badge">R$40–60 por pessoa</span>
+      </div>
+      <div class="hero-cta">
+        <a href="#menu" class="btn btn-primary">Ver Cardápio</a>
+        <a href="#contato" class="btn btn-outline">Como Chegar</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ===== INFO RÁPIDA ===== -->
+  <section class="quick-info">
+    <div class="qi-grid">
+      <div class="qi-item">
+        <div class="qi-icon">🕐</div>
+        <div>
+          <h4>Horário</h4>
+          <p>Aberto até 23h</p>
+        </div>
+      </div>
+      <div class="qi-item">
+        <div class="qi-icon">📍</div>
+        <div>
+          <h4>Localização</h4>
+          <p>Tatuapé, São Paulo – SP</p>
+        </div>
+      </div>
+      <div class="qi-item">
+        <div class="qi-icon">🍽️</div>
+        <div>
+          <h4>Serviços</h4>
+          <p>Salão & Delivery</p>
+        </div>
+      </div>
+      <div class="qi-item">
+        <div class="qi-icon">♿</div>
+        <div>
+          <h4>Acessibilidade</h4>
+          <p>Espaço acessível</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-img-wrap">
+          <img
+            src="img/foto3-interior.png"
+            alt="Interior do Palazio Del Chefe"
+            loading="lazy"
+          />
+          <div class="sobre-img-accent"></div>
+        </div>
+        <div class="sobre-text">
+          <p class="section-label">Nossa história</p>
+          <h2 class="section-title">Um palácio de<br /><em>sabores</em></h2>
+          <p>
+            O <strong>Palazio Del Chefe</strong> é um restaurante aconchegante no coração
+            do Tatuapé, em São Paulo. Com música ambiente e televisão, o espaço convida
+            tanto para um almoço tranquilo quanto para um jantar em boa companhia.
+          </p>
+          <p>
+            Nosso cardápio é marcado por pratos bem servidos e preparados com
+            ingredientes de qualidade — da clássica <strong>feijoada</strong> ao
+            crocante <strong>torresmo</strong>, passando pelo irresistível
+            <strong>pão na chapa</strong>.
+          </p>
+          <div class="sobre-stats">
+            <div class="stat">
+              <span class="stat-num">4.7</span>
+              <span class="stat-label">Estrelas Google</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">105+</span>
+              <span class="stat-label">Avaliações</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">R$40</span>
+              <span class="stat-label">A partir de</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CARDÁPIO ===== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <p class="section-label text-center">O que servimos</p>
+      <h2 class="section-title text-center">Nosso <em>Cardápio</em></h2>
+      <p class="section-desc text-center">
+        Pratos generosos, preparados com carinho e sabor de verdade.
+      </p>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="pratos">Pratos</button>
+        <button class="tab-btn" data-tab="porcoes">Porções</button>
+        <button class="tab-btn" data-tab="sobremesas">Sobremesas</button>
+      </div>
+
+      <div class="menu-grid" id="tab-pratos">
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <img src="img/foto4.jpg" alt="Feijoada Completa" loading="lazy" />
+            <span class="menu-tag">Popular</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Feijoada Completa</h3>
+            <p>Feijão preto com carnes selecionadas, couve, farofa, laranja e arroz. Tradicional e irresistível.</p>
+            <div class="menu-footer">
+              <span class="menu-price">R$ 45–55</span>
+              <span class="menu-badge">Salão & Delivery</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <img src="img/foto5.jpg" alt="Prato do Chefe" loading="lazy" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Prato do Chefe</h3>
+            <p>Carne grelhada ao ponto, acompanhada de arroz, feijão, farofa e salada fresca da estação.</p>
+            <div class="menu-footer">
+              <span class="menu-price">R$ 50–60</span>
+              <span class="menu-badge">Salão & Delivery</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <img src="img/foto6.jpg" alt="Prato Executivo" loading="lazy" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Executivo do Dia</h3>
+            <p>Prato completo com proteína, arroz, feijão, legumes e sobremesa. Perfeito para o almoço.</p>
+            <div class="menu-footer">
+              <span class="menu-price">R$ 40–50</span>
+              <span class="menu-badge">Salão & Delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-grid hidden" id="tab-porcoes">
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <img src="img/foto7.jpg" alt="Torresmo" loading="lazy" />
+            <span class="menu-tag">Favorito</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Torresmo Crocante</h3>
+            <p>Torresmo frito na hora, dourado e crocante por fora, macio por dentro. Acompanha molho da casa.</p>
+            <div class="menu-footer">
+              <span class="menu-price">R$ 35–45</span>
+              <span class="menu-badge">Porção</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <img src="img/foto8.jpg" alt="Pão na Chapa" loading="lazy" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Pão na Chapa</h3>
+            <p>Pão francês grelhado na manteiga, crocante e quentinho. Perfeito para petiscar.</p>
+            <div class="menu-footer">
+              <span class="menu-price">R$ 12–18</span>
+              <span class="menu-badge">Entrada</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <img src="img/foto6.jpg" alt="Petisco da Casa" loading="lazy" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Petisco da Casa</h3>
+            <p>Mix de frios, queijos e acompanhamentos selecionados pelo chef. Ideal para compartilhar.</p>
+            <div class="menu-footer">
+              <span class="menu-price">R$ 40–50</span>
+              <span class="menu-badge">Porção</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-grid hidden" id="tab-sobremesas">
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <img src="img/foto1-exterior.jpg" alt="Pudim de Leite" loading="lazy" />
+            <span class="menu-tag">Clássico</span>
+          </div>
+          <div class="menu-card-body">
+            <h3>Pudim de Leite</h3>
+            <p>Pudim cremoso com calda de caramelo. Feito na hora, direto para a sua mesa.</p>
+            <div class="menu-footer">
+              <span class="menu-price">R$ 15–20</span>
+              <span class="menu-badge">Sobremesa</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-img">
+            <img src="img/foto3-interior.png" alt="Sobremesa do Dia" loading="lazy" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Sobremesa do Dia</h3>
+            <p>Pergunte ao garçom sobre a sobremesa especial do dia — sempre uma surpresa deliciosa.</p>
+            <div class="menu-footer">
+              <span class="menu-price">R$ 12–18</span>
+              <span class="menu-badge">Sobremesa</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="menu-note">* Preços aproximados. Consulte o cardápio completo no restaurante.</p>
+    </div>
+  </section>
+
+  <!-- ===== GALERIA ===== -->
+  <section class="galeria">
+    <div class="galeria-grid">
+      <div class="gal-item gal-tall">
+        <img src="img/foto1-exterior.jpg" alt="Ambiente do Palazio Del Chefe" loading="lazy" />
+      </div>
+      <div class="gal-item">
+        <img src="img/foto5.jpg" alt="Pratos do Palazio Del Chefe" loading="lazy" />
+      </div>
+      <div class="gal-item">
+        <img src="img/foto6.jpg" alt="Comida do restaurante" loading="lazy" />
+      </div>
+      <div class="gal-item gal-wide">
+        <img src="img/foto8.jpg" alt="Interior do restaurante" loading="lazy" />
+      </div>
+      <div class="gal-item">
+        <img src="img/foto7.jpg" alt="Detalhe do restaurante" loading="lazy" />
+      </div>
+      <div class="gal-item">
+        <img src="img/foto4.jpg" alt="Salão do Palazio Del Chefe" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AVALIAÇÕES ===== -->
+  <section class="avaliacoes" id="avaliacoes">
+    <div class="container">
+      <p class="section-label text-center">O que dizem nossos clientes</p>
+      <h2 class="section-title text-center"><em>Avaliações</em></h2>
+
+      <div class="rating-summary">
+        <div class="rating-big">
+          <span class="rating-num">4.7</span>
+          <div class="stars">★★★★★</div>
+          <span class="rating-count">105 avaliações no Google</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-avatar">J</div>
+            <div>
+              <strong>Jonatan Moura</strong>
+              <span class="review-stars">★★★★★</span>
+            </div>
+          </div>
+          <p>"Um lugar agradável com música ambiente e televisão. Comida boa e bom atendimento. O garçom foi muito atencioso e honesto."</p>
+          <span class="review-date">Há 4 meses</span>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <div class="review-avatar">M</div>
+            <div>
+              <strong>Maria Fabrícia</strong>
+              <span class="review-stars">★★★★★</span>
+            </div>
+          </div>
+          <p>"Absolutamente tudo foi perfeito! Da recepção e do ambiente à comida excepcional e ao atendimento gentil. Se você está no Tatuapé, não perca."</p>
+          <span class="review-date">Há 5 meses</span>
+        </div>
+
+        <div class="review-card review-card--highlight">
+          <div class="review-header">
+            <div class="review-avatar">G</div>
+            <div>
+              <strong>Google Maps</strong>
+              <span class="review-stars">★★★★½</span>
+            </div>
+          </div>
+          <p>"Pratos bem servidos, ambiente familiar e música agradável. Um dos melhores restaurantes do Tatuapé com preço justo."</p>
+          <span class="review-date">Clientes verificados</span>
+        </div>
+      </div>
+
+      <div class="reviews-cta">
+        <a
+          href="https://www.google.com/maps/place/Palazio+Del+Chefe/@-23.5425015,-46.5644402,17z"
+          target="_blank"
+          class="btn btn-outline"
+        >Ver todas as avaliações no Google</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO / INFO ===== -->
+  <section class="contato" id="contato">
+    <div class="container">
+      <p class="section-label text-center">Venha nos visitar</p>
+      <h2 class="section-title text-center">Informações & <em>Contato</em></h2>
+
+      <div class="contato-grid">
+        <div class="contato-info">
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div>
+              <h4>Endereço</h4>
+              <p>R. Apucarana, 480<br />Tatuapé, São Paulo – SP<br />CEP 03311-000</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">🕐</div>
+            <div>
+              <h4>Horário de Funcionamento</h4>
+              <table class="hours-table">
+                <tr><td>Segunda a Sexta</td><td>11h – 23h</td></tr>
+                <tr><td>Sábado</td><td>11h – 23h</td></tr>
+                <tr><td>Domingo</td><td>11h – 23h</td></tr>
+              </table>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div>
+              <h4>Telefone</h4>
+              <p><a href="tel:+551123597134">(11) 2359-7134</a></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">🛵</div>
+            <div>
+              <h4>Delivery</h4>
+              <p>Pedidos pelo telefone ou<br />aplicativos de entrega</p>
+            </div>
+          </div>
+
+          <div class="contato-actions">
+            <a href="tel:+551123597134" class="btn btn-primary">Ligar agora</a>
+            <a
+              href="https://www.google.com/maps/place/Palazio+Del+Chefe/@-23.5425015,-46.5644402,17z"
+              target="_blank"
+              class="btn btn-outline"
+            >Ver no Google Maps</a>
+          </div>
+        </div>
+
+        <div class="contato-mapa">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.07!2d-46.5644402!3d-23.5425015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5f0018afe5f5%3A0x3949505257c57a90!2sPalazio%20Del%20Chefe!5e0!3m2!1spt-BR!2sbr!4v1"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Localização Palazio Del Chefe"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="logo-main">Palazio</span>
+        <span class="logo-sub">Del Chefe</span>
+        <p>R. Apucarana, 480 – Tatuapé, SP</p>
+      </div>
+      <div class="footer-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#menu">Cardápio</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.google.com/maps/place/Palazio+Del+Chefe" target="_blank" aria-label="Google Maps">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Palazio Del Chefe · Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
